@@ -1,5 +1,7 @@
 # ⏱️ Study Timer with Pomodoro
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 **Study Timer with Pomodoro** is an offline productivity app built with **Flutter** to help students and professionals manage their time efficiently using the Pomodoro technique.
 
 It allows users to organize tasks, focus with timers, take regular breaks, and track their productivity through daily and weekly statistics.
